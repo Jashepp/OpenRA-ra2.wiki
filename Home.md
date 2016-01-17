@@ -23,6 +23,7 @@ The game can be bought and downloaded from the following official places:
 * [XWIS](http://xwis.net/forums/index.php/topic/163831-how-to-play/)
 
 ### Disc
+If you own the original CDs:
 
 1. Locate Game1.CAB on CD1 in the INSTALL/ directory.
 2. Copy all required mixes into your content folder.  
