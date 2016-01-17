@@ -17,7 +17,7 @@ The mod expects the original Red Alert 2 game assets in place. Put the .mix arch
 Create the `ra2` directory if it does not exist.
 
 ### Download
-The game can bought and downloaded from the following official places:
+The game can be bought and downloaded from the following official places:
 
 * [EA Origin](https://www.origin.com/en-de/store/buy/c-c-the-ultimate-collection/pc-download/bundle/ultimate-collection)
 * [XWIS](http://xwis.net/forums/index.php/topic/163831-how-to-play/)
