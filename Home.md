@@ -1,7 +1,5 @@
-### Welcome to the wiki of the RA2 mod for OpenRA!
-
-# Installing the mod
-
+# Installation
+## Mod
 Put the contents of this repository into the following folder depending on your operating system:
 
 * Windows: `%USERPROFILE%\My Documents\OpenRA\mods\ra2`
@@ -10,23 +8,30 @@ Put the contents of this repository into the following folder depending on your 
 
 It currently depends on the latest development version of the engine. See https://github.com/OpenRA/OpenRA/wiki/Compiling for details.
 
-# Installing the required RA2 content from your CD
-
-
-### 1. Locate Game1.CAB on CD1 in the INSTALL/ directory.
-
-### 2. Copy all required mixes into your content folder.  
-The content folder is located at:
+## Content
+The mod expects the original Red Alert 2 game assets in place. Put the .mix archives in the following directory depending on your operating system.
   * Windows:  `My Documents\OpenRA\Content\ra2\`
   * Mac OSX:  `~/Library/Application Support/OpenRA/Content/ra2/`
   * Linux:  `~/.openra/Content/ra2/`
 
-(Create the `ra2` directory if it does not exist.)
+Create the `ra2` directory if it does not exist.
+
+### Download
+The game can bought and downloaded from the following official places:
+
+* [EA Origin](https://www.origin.com/en-de/store/buy/c-c-the-ultimate-collection/pc-download/bundle/ultimate-collection)
+* [XWIS](http://xwis.net/forums/index.php/topic/163831-how-to-play/)
+
+### Disc
+
+1. Locate Game1.CAB on CD1 in the INSTALL/ directory.
+2. Copy all required mixes into your content folder.  
+
   
 The mixes inside of `Game1.CAB` are `ra2.mix` and `language.mix`.
 Copy those two into your content folder.  
 For the soundtrack you want `theme.mix` from your CD.
 
-## The "Install content" panel shows still up?
+#### The "Install content" panel shows still up?
 
 Make sure that you have files named `ra2.mix` and `language.mix` in your content folder. Even though you e.g. extracted all mixes from `ra2.mix` (which would work ingame) the OpenRA content installer still looks for `ra2.mix`.
