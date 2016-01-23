@@ -1,3 +1,10 @@
+#Compilation
+## Windows
+Run `make all` in the command line.
+
+## Unix
+Run `cd OpenRA.Mods.RA2 && xbuild` in a terminal.
+
 # Installation
 ## Mod
 Put the contents of this repository into the following folder depending on your operating system:
