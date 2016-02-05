@@ -14,7 +14,7 @@ This will open a black command line prompt.
 5. Type "dependencies"
 Then, when asked for the OpenRA installation folder, type "C:\Users\your_username\Desktop\Bleed\"
  
-6. In Explorer, go to "C:\Users\user01\Documents\OpenRA\mods\ra2\OpenRA.Mods.RA2\dependencies\" and copy all the files.
+6. In Explorer, go to "C:\Users\your_username\Documents\OpenRA\mods\ra2\OpenRA.Mods.RA2\dependencies\" and copy all the files.
 Go to the root of the OpenRA Bleed folder and paste the files, overwrite if asked.
  
 7. Go back to the "C:\Users\your_username\Documents\OpenRA\mods\ra2\ folder and relaunch make.cmd.
