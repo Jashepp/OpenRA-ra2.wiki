@@ -3,7 +3,7 @@
 Run `make all` in the command line.
 
 ## Unix
-Run `cd OpenRA.Mods.RA2 && xbuild` in a terminal.
+Navigate to the `OpenRA.Mods.RA2` folder. Copy or link DLLs into the `dependencies` folder. Run `xbuild` in a terminal.
 
 # Installation
 ## Mod
