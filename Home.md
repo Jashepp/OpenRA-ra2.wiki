@@ -28,7 +28,7 @@ xbuild
 bash /build/OpenRA/mods/ra2/fetch-content.sh
 
 4. run the game 
-~/build/OpenRA/launch-game.sh
+bash ~/build/OpenRA/launch-game.sh
 </pre>
 
 # Installation
