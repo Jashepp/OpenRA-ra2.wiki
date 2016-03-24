@@ -3,7 +3,7 @@
 Run `make all` in the command line.
 
 ## Unix
-1. build OpenRA
+<pre>1. build OpenRA
 mkdir ~/build
 cd ~/build
 git clone https://github.com/OpenRA/OpenRA.git
@@ -28,9 +28,8 @@ xbuild
 bash /build/OpenRA/mods/ra2/fetch-content.sh
 
 4. run the game 
-bash ~/build/OpenRA/launch-game.sh
-------------------------------------------------------------------------------------------
-
+~/build/OpenRA/launch-game.sh
+</pre>
 
 # Installation
 ## Mod
