@@ -22,9 +22,9 @@ Type "all"
  
 8. Now you can go to the OpenRA Bleed folder and launch the game with OpenRA.exe.
 
-# Linux
+# Unix
 
-1. build OpenRA
+1. Build OpenRA
 ```shell
 mkdir ~/build
 cd ~/build
@@ -34,7 +34,7 @@ make dependencies
 make all
 ```
 
-2. build RA2
+2. Build RA2
 ```shell
 cd ~/build/OpenRA/mods/
 git clone https://github.com/OpenRA/ra2.git
@@ -49,12 +49,12 @@ cd ~/build/OpenRA/OpenRA.Mods.RA2
 xbuild
 ```
 
-3. fetch some game content without original cd and install automatically
+3. Fetch some game content without original CD and install automatically.
 ```shell
 bash /build/OpenRA/mods/ra2/fetch-content.sh
 ```
 
-4. run the game
+4. Run the game
 ```shell
 bash ~/build/OpenRA/launch-game.sh
 ```
