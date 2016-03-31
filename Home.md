@@ -3,37 +3,10 @@
 Run `make all` in the command line.
 
 ## Unix
-<pre>1. build OpenRA
-mkdir ~/build
-cd ~/build
-git clone https://github.com/OpenRA/OpenRA.git
-cd OpenRA
-make dependencies
-make all
-
-2. build RA2
-cd ~/build/OpenRA/mods/
-git clone https://github.com/OpenRA/ra2.git
-ln -s ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2 ~/build/OpenRA/OpenRA.Mods.RA2
-cd ~/build/OpenRA/OpenRA.Mods.RA2/dependencies
-ln -s ../../Eluant.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/Eluant.dll
-ln -s ../../OpenRA.Game.exe ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Game.exe
-ln -s ../../mods/common/OpenRA.Mods.Common.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.Common.dll
-ln -s ../../mods/ra/OpenRA.Mods.RA.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.RA.dll
-ln -s ../../mods/ts/OpenRA.Mods.TS.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.TS.dll
-cd ~/build/OpenRA/OpenRA.Mods.RA2
-xbuild
-
-3. fetch some game content without original cd and install automatically
-bash /build/OpenRA/mods/ra2/fetch-content.sh
-
-4. run the game 
-bash ~/build/OpenRA/launch-game.sh
-</pre>
+Navigate to the `OpenRA.Mods.RA2` folder. Copy or link DLLs into the `dependencies` folder. Run `xbuild` in a terminal.
 
 # Installation
 ## Mod
-
 Put the contents of this repository into the following folder depending on your operating system:
 
 * Windows: `%USERPROFILE%\My Documents\OpenRA\mods\ra2`
