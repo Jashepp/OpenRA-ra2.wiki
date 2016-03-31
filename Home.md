@@ -1,4 +1,7 @@
 #Compilation
+
+See [Step-by-Step](Step-by-Step) for detailed how-to instructions.
+
 ## Windows
 Run `make all` in the command line.
 
