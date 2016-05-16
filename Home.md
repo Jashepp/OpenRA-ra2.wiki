@@ -1,3 +1,5 @@
+The mod only works with the latest development version of the OpenRA engine.
+
 #Compilation
 
 See [Step-by-Step](Step-by-Step) for detailed how-to instructions.
