@@ -50,7 +50,7 @@ xbuild
 
 3. Fetch some game content without original CD and install automatically.
 ```shell
-bash /build/OpenRA/mods/ra2/fetch-content.sh
+bash ~/build/OpenRA/mods/ra2/fetch-content.sh
 ```
 
 4. Run the game
