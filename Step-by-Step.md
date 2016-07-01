@@ -12,14 +12,14 @@ Extract it into a folder of your choice (for example, in a folder named "ra2" on
 This will open a black command line prompt
 
 5. Type "dependencies C:\Users\your_username\Desktop\Bleed\"
- 
+
 6. Relaunch make.cmd and type "all"
- 
+
 7. Now you can go to the OpenRA Bleed folder and launch the game with `OpenRA.exe`.
 
 # Unix
 
-1. Build OpenRA
+A. Build OpenRA
 ```shell
 mkdir ~/build
 cd ~/build
@@ -29,7 +29,7 @@ make dependencies
 make all
 ```
 
-2. Build RA2
+B. Build RA2
 ```shell
 cd ~/build/OpenRA/mods/
 git clone https://github.com/OpenRA/ra2.git
@@ -44,12 +44,12 @@ cd ~/build/OpenRA/OpenRA.Mods.RA2
 xbuild
 ```
 
-3. Fetch some game content without original CD and install automatically.
+C. Fetch some game content without original CD and install automatically.
 ```shell
 bash ~/build/OpenRA/mods/ra2/fetch-content.sh
 ```
 
-4. Run the game
+D. Run the game
 ```shell
 bash ~/build/OpenRA/launch-game.sh
 ```
