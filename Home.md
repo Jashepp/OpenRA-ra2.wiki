@@ -5,7 +5,7 @@ The mod only works with the latest development version of the OpenRA engine.
 See [Step-by-Step](Step-by-Step) for detailed how-to instructions.
 
 ## Windows
-Run `make all` in the command line.
+Run `make dependencies` and then `make all` in the command line.
 
 ## Unix
 Navigate to the `OpenRA.Mods.RA2` folder. Copy or link DLLs into the `dependencies` folder. Run `xbuild` in a terminal.
