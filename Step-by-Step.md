@@ -26,7 +26,7 @@ cd ~/build
 git clone https://github.com/OpenRA/OpenRA.git
 cd OpenRA
 make dependencies
-make all
+make
 ```
 
 B. Build RA2
