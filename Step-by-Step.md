@@ -17,14 +17,14 @@ Extract the contained folder into a folder of your choice (for example, on the D
 
 7. Cut this "ra2" folder and paste it into "C:\Users\your_username\Documents\OpenRA\mods\"
 
-9. In the Explorer, go to your "C:\Users\your_username\Documents\OpenRA\mods\ra2\" folder and double-click on the make.cmd file.
+8. In the Explorer, go to your "C:\Users\your_username\Documents\OpenRA\mods\ra2\" folder and double-click on the make.cmd file.
 This will open a black command line prompt
 
-10. Type "dependencies C:\Users\your_username\Desktop\Bleed\"
+9. Type "dependencies C:\Users\your_username\Desktop\Bleed\"
 
-11. Relaunch make.cmd and type "all"
+10. Relaunch make.cmd and type "all"
 
-12. Now you can go to the OpenRA Bleed folder and launch the game with `OpenRA.exe`.
+11. Now you can go to the OpenRA Bleed folder and launch the game with `OpenRA.exe`.
 
 # Unix
 
