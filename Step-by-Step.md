@@ -3,21 +3,28 @@
 1. Download the zipped OpenRA developer build from https://github.com/OpenRA/OpenRA/archive/bleed.zip
 Extract it into a folder of your choice (for example, in a folder named "Bleed" on the Desktop)
 
-2. Download  the zipped RA2 mod from https://github.com/OpenRA/ra2/archive/master.zip
-Extract the contained folder into a folder of your choice (for example, on the Desktop)
-
-3. Rename the extracted folder from "ra2-master" to "ra2"
-
-4. Cut this "ra2" folder and paste it into "C:\Users\your_username\Documents\OpenRA\mods\"
-
-5. In the Explorer, go to your "C:\Users\your_username\Documents\OpenRA\mods\ra2\" folder and double-click on the make.cmd file.
+2. Double-click on the make.cmd file in the "Bleed" folder on the Desktop.
 This will open a black command line prompt
 
-6. Type "dependencies C:\Users\your_username\Desktop\Bleed\"
+3. Type "dependencies"
 
-7. Relaunch make.cmd and type "all"
+4. Relaunch make.cmd and type "all"
 
-8. Now you can go to the OpenRA Bleed folder and launch the game with `OpenRA.exe`.
+5. Download  the zipped RA2 mod from https://github.com/OpenRA/ra2/archive/master.zip
+Extract the contained folder into a folder of your choice (for example, on the Desktop)
+
+6. Rename the extracted folder from "ra2-master" to "ra2"
+
+7. Cut this "ra2" folder and paste it into "C:\Users\your_username\Documents\OpenRA\mods\"
+
+9. In the Explorer, go to your "C:\Users\your_username\Documents\OpenRA\mods\ra2\" folder and double-click on the make.cmd file.
+This will open a black command line prompt
+
+10. Type "dependencies C:\Users\your_username\Desktop\Bleed\"
+
+11. Relaunch make.cmd and type "all"
+
+12. Now you can go to the OpenRA Bleed folder and launch the game with `OpenRA.exe`.
 
 # Unix
 
