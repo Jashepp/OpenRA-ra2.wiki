@@ -22,7 +22,7 @@ This will open a black command line prompt.
 
 9. Type `dependencies`.
 
-10. You will be asked for the path to your OpenRA installation. Write the path where you extracted OpenRA in step 1 of this guide, where `make.cmd` from step 2 of this guide is located. Example: If you extracted OpenRA in step 1 of this guide to a folder named `Bleed` on the Desktop, you should write: `C:\Users\your_username\Desktop\Bleed`, where `C:\Users\your_username\` is the value of variable `%USERPROFILE%`. Don't know the value of the variable `%USERPROFILE%`? Press the `Windows key + R`, type `cmd`, in the opened Command Prompt write `echo %USERPROFILE%`.
+10. You will be asked for the path to your OpenRA installation. Write the path where you extracted OpenRA in step 1 of this guide, where `make.cmd` from step 2 of this guide is located. Example: If you extracted OpenRA in step 1 of this guide to a folder named `Bleed` on the Desktop, you should write: `C:\Users\your_username\Desktop\Bleed`, where `C:\Users\your_username` is the value of variable `%USERPROFILE%`. Don't know the value of the variable `%USERPROFILE%`? Press the `Windows key + R`, type `cmd`, in the opened Command Prompt write `echo %USERPROFILE%`.
 
 11. Relaunch `make.cmd` and type `all`.
 
