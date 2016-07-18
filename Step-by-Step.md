@@ -17,14 +17,14 @@ Extract the contained folder into a folder of your choice (for example, on the D
 
 7. Cut this `ra2` folder and paste it into `%USERPROFILE%\Documents\OpenRA\mods\`.
 
-8. In the Explorer, go to your `%USERPROFILE%\Documents\OpenRA\mods\ra2\` folder and double-click on the `make.cmd` file.
-This will open a black command line prompt.
+8. Download [Cake](https://github.com/cake-build/cake/releases/download/v0.13.0/Cake-bin-v0.13.0.zip), extract it to a folder and the add the path to the folder to the `PATH` system variable ("My Computer" > "Properties" > "Advanced" > "Environment Variables" > "Path"). (See http://www.computerhope.com/issues/ch000549.htm for more detailed instructions.)
 
-9. Type `dependencies`.
+9. In the Explorer, go to your `%USERPROFILE%\Documents\OpenRA\mods\ra2\` folder and double-click on the `make.cmd` file.
+This will open a black command line prompt. If you don't know the value of the variable `%USERPROFILE%`, press the `Windows key + R`, type `cmd`, in the opened Command Prompt write `echo %USERPROFILE%`.
 
-10. You will be asked for the path to your OpenRA installation. Write the path where you extracted OpenRA in step 1 of this guide, where `make.cmd` from step 2 of this guide is located. Example: If you extracted OpenRA's `OpenRA-bleed` folder in step 1 of this guide on the Desktop, you should write: `C:\Users\your_username\Desktop\OpenRA-bleed`, where `C:\Users\your_username` is the value of variable `%USERPROFILE%`. Don't know the value of the variable `%USERPROFILE%`? Press the `Windows key + R`, type `cmd`, in the opened Command Prompt write `echo %USERPROFILE%`.
+10. You will be asked for the path to your OpenRA installation. Write the path where you extracted OpenRA in step 1 of this guide, where `make.cmd` from step 2 of this guide is located. Example: If you extracted OpenRA's `OpenRA-bleed` folder in step 1 of this guide on the Desktop, you should write: `C:\Users\your_username\Desktop\OpenRA-bleed`, where `C:\Users\your_username` is the value of variable `%USERPROFILE%`.
 
-11. Relaunch `make.cmd` and type `all`.
+11. Now you'll be asked several times if you want to copy a file. Always press "y".
 
 12. Now you can go to the OpenRA `OpenRA-bleed` folder and launch the game with `OpenRA.exe`.
 
