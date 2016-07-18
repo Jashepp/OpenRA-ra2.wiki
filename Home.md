@@ -4,11 +4,8 @@ The mod only works with the latest development version of the OpenRA engine.
 
 See [Step-by-Step](Step-by-Step) for detailed how-to instructions.
 
-## Windows
-Run `make dependencies` and then `make all` in the command line.
-
-## Unix
-Navigate to the `OpenRA.Mods.RA2` folder. Copy or link DLLs into the `dependencies` folder. Run `xbuild` in a terminal.
+Generally, you need [Cake]() to run the makefiles ([Cake for windows](https://github.com/cake-build/cake/releases/download/v0.13.0/Cake-bin-v0.13.0.zip)).
+The you run `make.cmd` (in the command line) on Windows and the `makefile` on Unix systems.
 
 # Installation
 ## Mod
