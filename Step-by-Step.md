@@ -17,7 +17,7 @@ Extract the contained folder into a folder of your choice (for example, on the D
 
 7. Cut this `ra2` folder and paste it into `%USERPROFILE%\Documents\OpenRA\mods\`.
 
-8. Download [Cake](https://github.com/cake-build/cake/releases/download/v0.13.0/Cake-bin-v0.13.0.zip), extract it to a folder and the add the path to the folder to the `PATH` system variable ("My Computer" > "Properties" > "Advanced" > "Environment Variables" > "Path"). (See http://www.computerhope.com/issues/ch000549.htm for more detailed instructions.)
+8. Download [Cake](https://github.com/cake-build/cake/releases/download/v0.13.0/Cake-bin-v0.13.0.zip), extract it to a folder and the add the path to the folder to the `PATH` system variable ("My Computer" > "Properties" > "Advanced" > "Environment Variables" > "Path"). (See http://www.computerhope.com/issues/ch000549.htm for more detailed instructions.) Windows 10 users must additionally unblock each binary file in the Cake folder (see troubleshooting section below.)
 
 9. In the Explorer, go to your `%USERPROFILE%\Documents\OpenRA\mods\ra2\` folder and double-click on the `make.cmd` file.
 This will open a black command line prompt. If you don't know the value of the variable `%USERPROFILE%`, press the `Windows key + R`, type `cmd`, in the opened Command Prompt write `echo %USERPROFILE%`.
@@ -66,3 +66,9 @@ D. Run the game
 ```shell
 bash ~/build/OpenRA/launch-game.sh
 ```
+
+# Troubleshooting
+
+**When I run make.cmd in the RA2 mod folder, I get a message saying "Error: Could not load file or assembly 'file:///(cake path)\Cake.Common.dll' or one of its dependencies. Operation is not supported."**
+
+On Windows 10, users must explicitly unblock any binaries downloaded from the web before they can be used. For each DLL in the Cake folder, and Cake.exe, you must right-click the file, go to Properties, and check "Unblock".
