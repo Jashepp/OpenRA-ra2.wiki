@@ -5,7 +5,7 @@ The mod only works with the latest development version of the OpenRA engine.
 See [Step-by-Step](Step-by-Step) for detailed how-to instructions.
 
 Generally, you need [Cake](http://cakebuild.net/) to run the makefiles ([Cake for windows](https://github.com/cake-build/cake/releases/download/v0.13.0/Cake-bin-v0.13.0.zip)).
-The you run `make.cmd` (in the command line) on Windows and `make` on Unix systems.
+Then you should run `make.cmd` (in the command line) on Windows and `make` on Unix systems.
 
 # Installation
 ## Mod
