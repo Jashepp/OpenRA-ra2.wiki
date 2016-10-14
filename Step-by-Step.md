@@ -64,6 +64,7 @@ bash ~/build/OpenRA/mods/ra2/fetch-content.sh
 
 D. Run the game
 ```shell
+cd ~/build/OpenRA/
 bash ~/build/OpenRA/launch-game.sh
 ```
 
