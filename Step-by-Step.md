@@ -30,7 +30,9 @@ This will open a black command line prompt. If you don't know the value of the v
 
 13. If the game crashes when trying to load the RA2 mod, copy the file `OpenRA.Mods.RA2.dll` from `%USERPROFILE%\Documents\OpenRA\mods\ra2\OpenRA.Mods.RA2\bin\Debug` to `%USERPROFILE%\Documents\OpenRA\mods\ra2`. This should fix the problem.
 
-**When I run make.cmd in the RA2 mod folder, I get a message saying "Error: Could not load file or assembly 'file:///(cake path)\Cake.Common.dll' or one of its dependencies. Operation is not supported."**
+### Known Problems
+
+**When I run make.cmd in the RA2 mod folder, I get a message saying "Error: Could not load file or assembly<br>'file:///(cake path)/Cake.Common.dll' or one of its dependencies. Operation is not supported."**
 
 On Windows 10, users must explicitly unblock any binaries downloaded from the web before they can be used. For each DLL in the Cake folder, and Cake.exe, you must right-click the file, go to Properties, and check "Unblock".
 
