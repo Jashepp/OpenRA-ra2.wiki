@@ -49,6 +49,7 @@ make
 ```
 
 B. Build RA2
+
 Use [`Cake`](http://cakebuild.net/) with our `build.cake` script or build the mod using the shell:
 ```shell
 cd ~/build/OpenRA/mods/
