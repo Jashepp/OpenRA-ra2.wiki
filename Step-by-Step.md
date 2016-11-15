@@ -47,6 +47,7 @@ make
 ```
 
 B. Build RA2
+Use [`Cake`](http://cakebuild.net/) with our `build.cake` script or build the mod using the shell:
 ```shell
 cd ~/build/OpenRA/mods/
 git clone https://github.com/OpenRA/ra2.git
@@ -59,6 +60,7 @@ ln -fs ~/build/OpenRA/mods/ra/OpenRA.Mods.RA.dll ~/build/OpenRA/OpenRA.Mods.RA2/
 ln -fs ~/build/OpenRA/mods/ts/OpenRA.Mods.TS.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.TS.dll
 cd ~/build/OpenRA/OpenRA.Mods.RA2
 xbuild
+cp ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2/bin/Debug/OpenRA.Mods.RA2.dll ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2
 ```
 
 C. Fetch some game content without original CD and install automatically.
