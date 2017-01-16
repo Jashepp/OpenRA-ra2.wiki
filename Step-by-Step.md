@@ -63,7 +63,7 @@ ln -fs ~/build/OpenRA/mods/ra/OpenRA.Mods.RA.dll ~/build/OpenRA/OpenRA.Mods.RA2/
 ln -fs ~/build/OpenRA/mods/ts/OpenRA.Mods.TS.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.TS.dll
 cd ~/build/OpenRA/OpenRA.Mods.RA2
 xbuild
-cp ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2/bin/Debug/OpenRA.Mods.RA2.dll ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2
+cp ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2/bin/Debug/OpenRA.Mods.RA2.dll ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2.dll
 ```
 
 C. Fetch some game content without original CD and install automatically.
