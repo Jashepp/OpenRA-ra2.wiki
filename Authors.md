@@ -8,8 +8,10 @@ Former maintainers:
 Also thanks to:
 * Atomic_Noodles
 * bvandenbogaard
+* cookgreen
 * Dasfonia
 * DnAp
+* drifthat
 * GrayHatter
 * Gyula Zimmermann (Graion Dilach)
 * Iamgoofball (AndrewJacksonThe2nd)
