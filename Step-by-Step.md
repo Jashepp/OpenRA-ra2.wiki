@@ -59,8 +59,7 @@ cd ~/build/OpenRA/OpenRA.Mods.RA2/dependencies
 ln -fs ~/build/OpenRA/Eluant.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/Eluant.dll
 ln -fs ~/build/OpenRA/OpenRA.Game.exe ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Game.exe
 ln -fs ~/build/OpenRA/mods/common/OpenRA.Mods.Common.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.Common.dll
-ln -fs ~/build/OpenRA/mods/ra/OpenRA.Mods.RA.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.RA.dll
-ln -fs ~/build/OpenRA/mods/ts/OpenRA.Mods.TS.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.TS.dll
+ln -fs ~/build/OpenRA/mods/common/OpenRA.Mods.Cnc.dll ~/build/OpenRA/OpenRA.Mods.RA2/dependencies/OpenRA.Mods.Cnc.dll
 cd ~/build/OpenRA/OpenRA.Mods.RA2
 xbuild
 cp ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2/bin/Debug/OpenRA.Mods.RA2.dll ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2.dll
