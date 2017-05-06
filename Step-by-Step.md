@@ -38,7 +38,7 @@ On Windows 10, users must explicitly unblock any binaries downloaded from the we
 
 # Unix
 
-A. Build OpenRA
+### A. Build OpenRA
 ```shell
 mkdir ~/build
 cd ~/build
@@ -48,7 +48,7 @@ make dependencies
 make
 ```
 
-B. Build RA2
+### B. Build RA2
 
 Use [`Cake`](http://cakebuild.net/) with our `build.cake` script or build the mod using the shell:
 ```shell
@@ -65,12 +65,14 @@ xbuild
 cp ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2/bin/Debug/OpenRA.Mods.RA2.dll ~/build/OpenRA/mods/ra2/OpenRA.Mods.RA2.dll
 ```
 
-C. Fetch some game content without original CD and install automatically.
+### C. Install the game content.
+
+If you don't have the original CDs to use the ingame content installer, you can try to fetch and install the game content automatically:
 ```shell
 bash ~/build/OpenRA/mods/ra2/fetch-content.sh
 ```
 
-D. Run the game
+### D. Run the game
 ```shell
 cd ~/build/OpenRA/
 bash ~/build/OpenRA/launch-game.sh
