@@ -1,9 +1,9 @@
-The maintainers of the ra2 mod are:
+The current maintainer of the ra2 mod is:
 * Lukas Franke (abcdefg30)
-* Matthias Mailänder (Mailaender)
 
 Former maintainers:
 * Taryn Hill (Phrohdoh)
+* Matthias Mailänder (Mailaender)
 
 Also thanks to:
 * Atomic_Noodles
@@ -20,3 +20,5 @@ Also thanks to:
 * Sean Hunt (coppro)
 * Sebastien Kerguen (xanax)
 * tomsons26
+
+## Special thanks to the AUTHORS of OpenRA for making it possible to recreate Red Alert 2
