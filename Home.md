@@ -1,12 +1,13 @@
-The mod only works with the latest development version of the OpenRA engine.
+Welcome to the Red Alert 2 mod for OpenRA wiki!
 
-# Compilation
+## Installing the mod
 
-Download the latest version of the RA2 repository from https://github.com/OpenRA/ra2/archive/master.zip.
-Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
-Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Red Alert 2.
+- Download the latest version of the RA2 repository from https://github.com/OpenRA/ra2/archive/master.zip.
+- Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
+- Install the mod content (see below).
+- Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Red Alert 2.
 
-## Content Installation
+## Installing the content
 The mod expects the original Red Alert 2 game assets in place. Put the .mix archives in the following directory depending on your operating system.
   * Windows:  `My Documents\OpenRA\Content\ra2\`
   * Mac OSX:  `~/Library/Application Support/OpenRA/Content/ra2/`
@@ -26,7 +27,6 @@ If you own the original CDs:
 1. Locate Game1.CAB on CD1 in the INSTALL/ directory.
 2. Copy all required mixes into your content folder.  
 
-  
 The mixes inside of `Game1.CAB` are `ra2.mix` and `language.mix`.
 Copy those two into your content folder.  
 For the soundtrack you want `theme.mix` from your CD.
