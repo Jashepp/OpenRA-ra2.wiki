@@ -2,22 +2,11 @@ The mod only works with the latest development version of the OpenRA engine.
 
 # Compilation
 
-See [Step-by-Step](Step-by-Step) for detailed how-to instructions.
+Download the latest version of the RA2 repository from https://github.com/OpenRA/ra2/archive/master.zip.
+Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
+Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Red Alert 2.
 
-Generally, you need [Cake](http://cakebuild.net/) to run the makefiles ([Cake for windows](https://github.com/cake-build/cake/releases/download/v0.13.0/Cake-bin-v0.13.0.zip)).
-Then you should run `make.cmd` (in the command line) on Windows and `make` on Unix systems.
-
-# Installation
-## Mod
-Put the contents of this repository into the following folder depending on your operating system:
-
-* Windows: `%USERPROFILE%\My Documents\OpenRA\mods\ra2`
-* Mac OSX: `~/Library/Application Support/OpenRA/mods/ra2`
-* Linux: `~/.openra/mods/ra2`
-
-It currently depends on the latest development version of the engine. See https://github.com/OpenRA/OpenRA/wiki/Compiling for details.
-
-## Content
+## Content Installation
 The mod expects the original Red Alert 2 game assets in place. Put the .mix archives in the following directory depending on your operating system.
   * Windows:  `My Documents\OpenRA\Content\ra2\`
   * Mac OSX:  `~/Library/Application Support/OpenRA/Content/ra2/`
