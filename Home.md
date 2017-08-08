@@ -8,6 +8,9 @@ Welcome to the Red Alert 2 mod for OpenRA wiki!
 - Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Red Alert 2.
 
 ## Installing the content
+
+Note: Normally installing the content from the ingame content installer is enough.
+
 The mod expects the original Red Alert 2 game assets in place. Put the .mix archives in the following directory depending on your operating system.
   * Windows:  `My Documents\OpenRA\Content\ra2\`
   * Mac OSX:  `~/Library/Application Support/OpenRA/Content/ra2/`
