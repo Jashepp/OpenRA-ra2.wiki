@@ -4,7 +4,6 @@ Welcome to the Red Alert 2 mod for OpenRA wiki!
 
 - Download the latest version of the RA2 repository from https://github.com/OpenRA/ra2/archive/master.zip.
 - Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
-- Install the mod content (see below).
 - Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Red Alert 2.
 
 ## Installing the content
