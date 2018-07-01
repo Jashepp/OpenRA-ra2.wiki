@@ -13,6 +13,7 @@ Also thanks to:
 * DnAp
 * drifthat
 * EngineGuy
+* forcecore
 * GrayHatter
 * Gyula Zimmermann (Graion Dilach)
 * Iamgoofball (AndrewJacksonThe2nd)
