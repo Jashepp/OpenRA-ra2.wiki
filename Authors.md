@@ -21,5 +21,6 @@ Also thanks to:
 * Sean Hunt (coppro)
 * Sebastien Kerguen (xanax)
 * tomsons26
+* torleif
 
 ## Special thanks to the AUTHORS of OpenRA for making it possible to recreate Red Alert 2
