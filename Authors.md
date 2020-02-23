@@ -20,6 +20,7 @@ Also thanks to:
 * Mustafa Alperen Seki (MustaphaTR)
 * Sean Hunt (coppro)
 * Sebastien Kerguen (xanax)
+* ShikiSuen
 * tomsons26
 * torleif
 
