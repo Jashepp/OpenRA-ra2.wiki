@@ -24,7 +24,7 @@ Note: Normally installing the content from the ingame content installer is enoug
 The mod expects the original Red Alert 2 game assets in place. Put the .mix archives in the following directory depending on your operating system.
   * Windows:  `My Documents\OpenRA\Content\ra2\`
   * Mac OSX:  `~/Library/Application Support/OpenRA/Content/ra2/`
-  * Linux:  `~/.openra/Content/ra2/`
+  * Linux:  `~/.config/openra/Content/ra2/`
 
 Create the `ra2` directory if it does not exist.
 
