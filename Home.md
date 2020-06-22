@@ -1,7 +1,7 @@
 Welcome to the Red Alert 2 mod for OpenRA wiki!
 
 ## Dependencies
-[Install](https://github.com/OpenRA/OpenRA/blob/release-20200503/INSTALL.md) the dependencies required to compile OpenRA.
+[Install](https://github.com/OpenRA/OpenRA/blob/release-20200202/INSTALL.md) the dependencies required to compile OpenRA.
 
 ## Installing the mod
 
