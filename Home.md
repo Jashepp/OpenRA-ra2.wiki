@@ -35,7 +35,6 @@ Create the `ra2` directory if it does not exist.
 The game can be bought and downloaded from the following official places:
 
 * [EA Origin](https://www.origin.com/en-de/store/buy/c-c-the-ultimate-collection/pc-download/bundle/ultimate-collection)
-* [XWIS](http://xwis.net/forums/index.php/topic/163831-how-to-play/)
 
 ### Disc
 If you own the original CDs:
