@@ -14,8 +14,8 @@ A Red Alert 2 mod based on the 2.5D features of the OpenRA engine. Requires the 
 The method above automatically downloads the OpenRA engine from GitHub. If you have already cloned the engine (OpenRA), you may follow the instructions below.
 
 - Make sure the engine resides in `ra2/engine`. There should be a file named `VERSION` in `ra2/engine`.
-- Check out the appropriate version (as indicated by the `ENGINE_VERSION` variable in `ra2/mod.config`) of the OpenRA engine. For example, run `git checkout release-20180307` in `ra2/engine`.
-- Edit `ra2/engine/VERSION` to match the value of `ENGINE_VERSION` in `ra2/mod.config`. For example, if `ra2/mod.config` says `ENGINE_VERSION="release-20180307"`, then the contents of `ra2/engine/VERSION` should be `release-20180307`.
+- Check out the appropriate version (as indicated by the `ENGINE_VERSION` variable in `ra2/mod.config`) of the OpenRA engine. For example, run `git checkout release-20231010` in `ra2/engine`.
+- Edit `ra2/engine/VERSION` to match the value of `ENGINE_VERSION` in `ra2/mod.config`. For example, if `ra2/mod.config` says `ENGINE_VERSION="release-20231010"`, then the contents of `ra2/engine/VERSION` should be `release-20231010`.
 - Create file `ra2/user.config` with the following contents: `AUTOMATIC_ENGINE_MANAGEMENT="False"`
 - Run `make dependencies` in `ra2/engine`. This fetches required external libraries.
 - Run `make all` in `ra2`
