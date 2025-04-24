@@ -1,7 +1,7 @@
 A Red Alert 2 mod based on the 2.5D features of the OpenRA engine. Requires the original game data to play.
 
 ## Dependencies
-[Install](https://github.com/OpenRA/OpenRA/blob/bleed/INSTALL.md) the dependencies required to compile OpenRA.
+[Install](https://github.com/OpenRA/OpenRA/blob/release-20231010/INSTALL.md) the dependencies required to compile OpenRA.
 
 ## Installing the mod
 
