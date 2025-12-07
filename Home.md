@@ -34,7 +34,8 @@ Create the `ra2` directory if it does not exist.
 ### Download
 The game can be bought and downloaded from the following official places:
 
-* [EA Origin](https://www.origin.com/en-de/store/buy/c-c-the-ultimate-collection/pc-download/bundle/ultimate-collection)
+* [EA](https://www.ea.com/games/command-and-conquer/command-and-conquer-the-ultimate-collection)
+* [Steam](https://store.steampowered.com/bundle/39394/Command__Conquer_The_Ultimate_Collection/)
 
 ### Disc
 If you own the original CDs:
