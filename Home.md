@@ -1,3 +1,4 @@
+
 A Red Alert 2 mod based on the 2.5D features of the OpenRA engine. Requires the original game data to play.
 
 ## Dependencies
@@ -50,3 +51,7 @@ For the soundtrack you want `theme.mix` from your CD.
 #### The "Install content" panel shows still up?
 
 Make sure that you have files named `ra2.mix` and `language.mix` in your content folder. Even though you e.g. extracted all mixes from `ra2.mix` (which would work ingame) the OpenRA content installer still looks for `ra2.mix`.
+
+---
+
+Original OpenRA/ra2 Wiki: https://github.com/OpenRA/ra2/wiki
